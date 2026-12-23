@@ -1,0 +1,18 @@
+import { chromium } from "playwright-core";
+import fs from "node:fs";
+const shell = fs.readdirSync("node_modules/.remotion/chrome-headless-shell")[0];
+const exe = `node_modules/.remotion/chrome-headless-shell/${shell}/win64/chrome-headless-shell-win64/chrome-headless-shell.exe`;
+const browser = await chromium.launch({ executablePath: exe, headless: true });
+const page = await browser.newPage({ viewport: { width: 540, height: 960 }, deviceScaleFactor: 2 });
+await page.goto("http://localhost:5173/", { waitUntil: "networkidle" });
+await page.getByRole("button", { name: "Oscuro" }).click();
+await page.getByRole("button", { name: "Grabación" }).click();
+await page.locator("textarea").fill("¿Tienen el taladro DeWalt DCD771 y a cuánto está?");
+const t0 = Date.now();
+await page.getByRole("button", { name: "Consultar" }).click();
+await page.getByText(/latencia/i).first().waitFor({ timeout: 120000 });
+console.log("latencia dewalt ms", Date.now() - t0);
+await page.waitForTimeout(500);
+console.log(await page.evaluate(() => document.body.innerText.slice(0, 1500)));
+await page.screenshot({ path: "../verify_playwright/ensayo_dewalt_full.png", fullPage: true });
+await browser.close();

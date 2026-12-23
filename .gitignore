@@ -1,0 +1,25 @@
+# Dependencias y logs
+node_modules/
+*.log
+__pycache__/
+.venv/
+
+# Videos: solo se sube el final de cada reel (video_final_*.mp4)
+*.mp4
+*.mov
+*.mkv
+!**/out/video_final_*.mp4
+
+# Intermedios regenerables de out/
+**/out/tmp*/
+**/out/frames*/
+**/out/verify/
+**/out/verify_v*/
+**/out/verify_playwright/
+**/out/verify_final/stills/
+**/out/palabras_estimadas*.json
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,477 @@
+{
+ "_doc": "v4 final generado por out/timeline_v4.py (sobre timeline_v3.py): editá esos scripts, no este JSON.",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "total": 39.6,
+ "media": {
+  "v01": "v01.mp4",
+  "v03": "v03.mp4",
+  "obs": "obs.mp4",
+  "pdf": "obs_pdf_horizontal.mp4",
+  "logo": "gepi-horizontal-white.svg",
+  "isotipo": "gepi-simbolo-white.svg"
+ },
+ "card": {
+  "x": 100,
+  "y": 320,
+  "w": 880,
+  "h": 1080
+ },
+ "safe": {
+  "top": 260,
+  "bottom": 420,
+  "right": 140
+ },
+ "audio": {
+  "v01": {
+   "file": "01_inicio_b1_b2.mp4.mp4",
+   "src_in": 0.55,
+   "src_out": 13.4,
+   "at": 0.0,
+   "fade_in": 0.0,
+   "fade_out": 0.12
+  },
+  "v02": {
+   "file": "02_voz_en_off.mp4.mp4",
+   "src_in": 0.0,
+   "src_out": 13.55,
+   "at": 12.85,
+   "fade_in": 0.03,
+   "fade_out": 0.05
+  },
+  "v03": {
+   "file": "03_cierre.mp4.mp4",
+   "src_in": 0.3,
+   "src_out": 10.57,
+   "at": 26.4,
+   "fade_in": 0.0,
+   "fade_out": 0.1
+  }
+ },
+ "face01": {
+  "from": 0.0,
+  "to": 12.85,
+  "src_in": 0.55,
+  "zoom_at": 6.55,
+  "zoom": 1.12,
+  "cut_at": 12.7,
+  "_doc": "video 01 cortado en 13,25 s orig (= 12,70 salida), antes de que se mueva la mano"
+ },
+ "split": {
+  "from": 3.05,
+  "to": 6.55,
+  "in_dur": 0.5,
+  "out_dur": 0.45,
+  "obs_in": 0.8,
+  "obs_out": 10.1,
+  "line_y": 1000,
+  "line_h": 3,
+  "panel_h": 644,
+  "face_lift": 60,
+  "caption_top": 1030
+ },
+ "demo": {
+  "from": 12.7,
+  "to": 26.55,
+  "label_prototipo": [
+   12.85,
+   26.4
+  ],
+  "isotipo_px": 48,
+  "isotipo_op": 0.6
+ },
+ "beats": [
+  {
+   "id": "idle_mk",
+   "src": "obs",
+   "from": 12.7,
+   "to": 13.8,
+   "obs_in": 0.7,
+   "obs_out": 1.8,
+   "cam": [
+    [
+     12.7,
+     540,
+     892,
+     1080
+    ]
+   ]
+  },
+  {
+   "id": "pegado_mk",
+   "src": "obs",
+   "from": 13.8,
+   "to": 14.6,
+   "obs_in": 2.0,
+   "obs_out": 2.8,
+   "cam": [
+    [
+     13.8,
+     540,
+     892,
+     1080
+    ]
+   ]
+  },
+  {
+   "id": "consulta_mk",
+   "src": "obs",
+   "from": 14.6,
+   "to": 15.1,
+   "obs_in": 2.8,
+   "obs_out": 4.9,
+   "cam": [
+    [
+     14.6,
+     540,
+     892,
+     1080
+    ]
+   ],
+   "espera": [
+    14.6,
+    16.0
+   ]
+  },
+  {
+   "id": "resp_mk",
+   "src": "obs",
+   "from": 15.1,
+   "to": 15.9,
+   "obs_in": 5.03,
+   "obs_out": 5.83,
+   "cam": [
+    [
+     15.1,
+     540,
+     892,
+     1080
+    ]
+   ]
+  },
+  {
+   "id": "scroll_ps",
+   "src": "obs",
+   "from": 15.9,
+   "to": 16.6,
+   "obs_in": 9.02,
+   "obs_out": 10.12,
+   "cam": [
+    [
+     15.9,
+     540,
+     892,
+     1080
+    ],
+    [
+     15.95,
+     540,
+     700,
+     1080
+    ]
+   ]
+  },
+  {
+   "id": "quieto_ps",
+   "src": "obs",
+   "from": 16.6,
+   "to": 18.85,
+   "obs_in": 10.12,
+   "obs_out": 12.37,
+   "cam": [
+    [
+     16.6,
+     540,
+     700,
+     1080
+    ],
+    [
+     16.65,
+     540,
+     640,
+     1000
+    ]
+   ],
+   "hl": [
+    {
+     "from": 16.65,
+     "to": 17.95,
+     "x": 72,
+     "y": 713,
+     "w": 936,
+     "h": 197,
+     "_doc": "PRECIO FINAL"
+    },
+    {
+     "from": 18.1,
+     "to": 18.85,
+     "x": 598,
+     "y": 280,
+     "w": 410,
+     "h": 80,
+     "_doc": "EN STOCK"
+    }
+   ]
+  },
+  {
+   "id": "scroll_cita",
+   "src": "obs",
+   "from": 18.85,
+   "to": 19.4,
+   "obs_in": 13.62,
+   "obs_out": 14.72,
+   "cam": [
+    [
+     18.85,
+     540,
+     640,
+     1000
+    ],
+    [
+     18.9,
+     540,
+     860,
+     1000
+    ]
+   ]
+  },
+  {
+   "id": "quieto_cita",
+   "src": "obs",
+   "from": 19.4,
+   "to": 20.0,
+   "obs_in": 14.72,
+   "obs_out": 15.32,
+   "cam": [
+    [
+     19.4,
+     540,
+     860,
+     1000
+    ]
+   ],
+   "hl": [
+    {
+     "from": 19.42,
+     "to": 20.0,
+     "x": 812,
+     "y": 912,
+     "w": 196,
+     "h": 80,
+     "_doc": "PÁG. 47"
+    }
+   ]
+  },
+  {
+   "id": "pdf_p47",
+   "src": "pdf",
+   "from": 20.0,
+   "to": 21.0,
+   "obs_in": 66.8,
+   "obs_out": 67.8,
+   "cam": [
+    [
+     20.0,
+     714,
+     453,
+     956
+    ],
+    [
+     21.0,
+     714,
+     453,
+     820
+    ]
+   ],
+   "card_h": 760,
+   "hl": [
+    {
+     "from": 20.25,
+     "to": 21.0,
+     "x": 704,
+     "y": 293,
+     "w": 112,
+     "h": 33,
+     "_doc": "título 9557HPG en el PDF"
+    }
+   ]
+  },
+  {
+   "id": "pegado_dw",
+   "src": "obs",
+   "from": 21.0,
+   "to": 22.7,
+   "obs_in": 19.12,
+   "obs_out": 19.9,
+   "cam": [
+    [
+     21.0,
+     540,
+     1214,
+     1080
+    ]
+   ],
+   "card_h": 440
+  },
+  {
+   "id": "consulta_dw",
+   "src": "obs",
+   "from": 22.7,
+   "to": 23.9,
+   "obs_in": 19.92,
+   "obs_out": 21.1,
+   "cam": [
+    [
+     22.7,
+     540,
+     1214,
+     1080
+    ]
+   ],
+   "card_h": 440
+  },
+  {
+   "id": "resp_dw",
+   "src": "obs",
+   "from": 23.9,
+   "to": 26.55,
+   "obs_in": 21.11,
+   "obs_out": 23.76,
+   "cam": [
+    [
+     23.9,
+     540,
+     1214,
+     1080
+    ]
+   ],
+   "card_h": 440
+  }
+ ],
+ "face03": {
+  "from": 26.4,
+  "to": 37.05,
+  "src_in": 0.3,
+  "in_dur": 0.5,
+  "out_from": 36.55,
+  "out_scale": 0.96
+ },
+ "plate": {
+  "from": 36.55,
+  "to": 39.6,
+  "logo_w": 600,
+  "logo_in": 37.1
+ },
+ "sfx": [
+  {
+   "t": 3.0,
+   "kind": "whoosh"
+  },
+  {
+   "t": 6.08,
+   "kind": "whoosh"
+  },
+  {
+   "t": 12.62,
+   "kind": "whoosh"
+  },
+  {
+   "t": 14.55,
+   "kind": "click"
+  },
+  {
+   "t": 16.65,
+   "kind": "pop"
+  },
+  {
+   "t": 18.1,
+   "kind": "pop"
+  },
+  {
+   "t": 19.42,
+   "kind": "pop"
+  },
+  {
+   "t": 19.92,
+   "kind": "whoosh"
+  },
+  {
+   "t": 20.95,
+   "kind": "whoosh"
+  },
+  {
+   "t": 22.65,
+   "kind": "click"
+  },
+  {
+   "t": 24.75,
+   "kind": "rechazo"
+  },
+  {
+   "t": 26.32,
+   "kind": "whoosh"
+  },
+  {
+   "t": 28.7,
+   "kind": "whoosh"
+  },
+  {
+   "t": 29.35,
+   "kind": "pop"
+  },
+  {
+   "t": 33.72,
+   "kind": "chime"
+  },
+  {
+   "t": 37.2,
+   "kind": "pop"
+  }
+ ],
+ "out_name": "video_final_gepi.mp4",
+ "sizes": {
+  "obs": [
+   1080,
+   1920
+  ],
+  "pdf": [
+   1440,
+   900
+  ]
+ },
+ "rects": {
+  "obs": {
+   "x": 0,
+   "y": 0,
+   "w": 1080,
+   "h": 1920
+  },
+  "pdf": {
+   "x": 0,
+   "y": 42,
+   "w": 1440,
+   "h": 858,
+   "_doc": "visor PDF sin su barra"
+  }
+ },
+ "rechazo": {
+  "at": 24.75,
+  "badge": "Sin respaldo · No inventa"
+ },
+ "cta": {
+  "from": 33.7,
+  "to": 36.5,
+  "y": 1180,
+  "text": "Escribinos por privado"
+ },
+ "whatsapp": {
+  "from": 28.75,
+  "to": 33.2,
+  "y": 1150,
+  "b_at": 29.35,
+  "a": "Motor RAG",
+  "b": "WhatsApp",
+  "label": "Mismo motor · desde el celular"
+ }
+}

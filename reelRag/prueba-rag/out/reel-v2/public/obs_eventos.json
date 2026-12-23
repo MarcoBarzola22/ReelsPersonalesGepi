@@ -1,0 +1,20 @@
+{
+ "eventos": {
+  "inicio": 0,
+  "makita_pegado": 2,
+  "makita_click": 2.8,
+  "makita_respuesta": 5.024,
+  "scroll_precio_stock": 9.024,
+  "quieto_precio_stock": 10.124,
+  "scroll_cita": 13.624,
+  "quieto_cita": 14.724,
+  "scroll_arriba": 18.224,
+  "dewalt_pegado": 19.124,
+  "dewalt_click": 19.924,
+  "dewalt_respuesta": 21.112,
+  "quieto_dewalt": 21.812,
+  "fin": 25.812
+ },
+ "capturas": 160,
+ "duracion": 25.81
+}

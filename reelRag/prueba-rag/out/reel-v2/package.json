@@ -1,0 +1,15 @@
+{
+  "name": "reel-v2",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Reel ../tmp_v2/video_mudo.mp4 --codec=h264 --muted"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.551",
+    "playwright-core": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  }
+}
