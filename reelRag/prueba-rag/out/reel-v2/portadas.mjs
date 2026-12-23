@@ -49,7 +49,7 @@ h1{font-size:80px;line-height:1.28;left:0;width:1080px;text-align:center;top:${S
 .rotulo img{height:30px}
 h1 span{background:#f4f4f1;color:#141413;padding:2px 16px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 h1 em{background:#f5c84b;color:#141413;padding:2px 16px}</style>`)
-    .replace(/<h1>.*<\/h1>/, `<h1><span>¿Seguís buscando</span><br><span>precios&nbsp;</span><em>en el PDF?</em></h1>`)
+    .replace(/<h1>.*<\/h1>/, `<h1><span>¿Seguís buscando</span><br><span>precios&nbsp;</span><em>en PDF?</em></h1>`)
     // El isotipo pasa de la esquina inferior a la izquierda del rótulo.
     .replace(/<img class="iso"[^>]*>/, "")
     .replace('<div class="rotulo">', `<div class="rotulo"><img src="${url("public/gepi-simbolo-white.svg")}">`),

@@ -30,7 +30,7 @@ GUION = {
             ((11.64, 12.25), "te lo dice."),
             ((12.44, 13.40), "No inventa un precio.")],
     "v03": [((0.52, 1.77), "Hoy lo ves desde mostrador,"),
-            ((1.92, 3.69), "y podemos conectar este mismo motor a WhatsApp"),
+            ((1.92, 3.69), "y podemos integrar este motor a WhatsApp"),
             ((3.99, 5.73), "para que consultes desde tu celular."),
             ((6.30, 10.35), "Si manejás catálogos largos, escribinos al privado y lo vemos aplicado a tu negocio.")],
 }
